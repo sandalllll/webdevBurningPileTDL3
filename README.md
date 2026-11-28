@@ -33,5 +33,3 @@
 Для предпросмотра: npm run preview
 
 Vite сам по себе не производит никаких проверок типов TypeScript, для этого перед сборкой необходимо запускать проверку vue-tsc
-
-pages: https://sandalllll.github.io/webdevBurningPileTDL2/#/
